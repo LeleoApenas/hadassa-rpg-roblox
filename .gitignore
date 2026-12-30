@@ -1,0 +1,15 @@
+# Arquivos gerados do Roblox Studio (cada PC gera o seu com `rojo build` ou `build_rbxlx.ps1` — evita conflito de merge!)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxlx.tmp
+build/
+sourcemap.json
+
+# Arquivos temporários de sistema e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
